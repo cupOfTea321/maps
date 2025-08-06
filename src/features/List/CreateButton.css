@@ -1,0 +1,97 @@
+.create-button-section {
+    padding: 16px;
+    border-top: 1px solid #e5e7eb;
+    background: #fafafa;
+}
+
+.drawing-status {
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+    border-radius: 8px;
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #1976d2;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.status-text {
+    font-weight: 600;
+    color: #1976d2;
+    font-size: 14px;
+}
+
+.drawing-instructions {
+    font-size: 13px;
+    color: #424242;
+    margin-bottom: 4px;
+}
+
+.keyboard-hints {
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+}
+
+.create-button {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.create-button.create-mode {
+    background: #007cbf;
+    color: white;
+}
+
+.create-button.create-mode:hover {
+    background: #005a8b;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 124, 191, 0.3);
+}
+
+.create-button.cancel-mode {
+    background: #f44336;
+    color: white;
+}
+
+.create-button.cancel-mode:hover {
+    background: #d32f2f;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+}
+
+.create-button:active {
+    transform: translateY(0);
+}
